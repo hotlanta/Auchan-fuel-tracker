@@ -2,7 +2,9 @@ name: Daily fuel price scrape
 
 on:
   schedule:
-    - cron: "23 7 * * *"
+    - cron: "23 3 * * *"
+      timezone: "Europe/Budapest"
+    - cron: "47 5 * * *"
       timezone: "Europe/Budapest"
   workflow_dispatch:
 
